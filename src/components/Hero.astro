@@ -33,11 +33,9 @@
     centerDot.style.animation = 'pulse 1.5s infinite ease-in-out';
     centerDot.style.opacity = '1';
     container.appendChild(centerDot);
-    // Create all dots for each ring
     for (let r = 0; r < rings; r++) {
       const radius = 15 + r * 20;
       const numDots = 6 + r * 6;
-      // Calculate color based on ring (yellow inner to white outer)
       const yellowAmount = Math.max(0, 1 - r / (rings - 1));
       const colorR = 255;
       const colorG = Math.floor(230 + 25 * (1 - yellowAmount));
